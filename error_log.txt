@@ -1,0 +1,6 @@
+2026-02-15 20:45:42,578 - ERROR - An error has occured
+Traceback (most recent call last):
+  File "C:\Users\user\PycharmProjects\PythonProject\errordetection.py", line 14, in error_detection
+    result = num1 / num2
+             ~~~~~^~~~~~
+TypeError: unsupported operand type(s) for /: 'str' and 'str'
